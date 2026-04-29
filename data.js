@@ -26,7 +26,14 @@ window.PORTFOLIO = {
       title: "Computer Scientist II",
       date: "May 2024 — Present",
       location: "Huntsville, AL",
-      desc: "Lead training of Surya, a heliophysics foundation model on 300 TB+ of 4K satellite observations using spectral–spatial Transformers with VAE + quantized latents (collab. w/ IBM, NVIDIA, Microsoft); scaled to 128× GH200 with TP/PP/FSDP and hybrid precision for 3.2× memory savings, plus TransformerEngine-based fused LN+MLP/attention enabling FP8/FP4 long-context training (10M+ tokens). Co-developed PrithviWxC — NASA's first 2.3B-param climate foundation model with a novel local–global attention objective combining masked-token reconstruction and autoregressive rollout; cut hurricane path error 68–76%, landfall error 4×, and temperature downscaling RMSE by >75%. Outperformed GraphCast and FourCastNet on benchmarks adopted by NOAA/NASA."
+      desc: [
+        "Worked on training of **Surya**, a heliophysics foundation model on 300 TB+ of 4K satellite observations using spectral–spatial Transformers with VAE + quantized latents (collab. w/ IBM, NVIDIA, Microsoft).",
+        "Scaled training to **128× GH200** with TP/PP/FSDP and hybrid precision for **3.2× memory savings**.",
+        "Built **TransformerEngine**-based fused LN+MLP and attention kernels enabling FP8/FP4 long-context training (**10M+ tokens**).",
+        "Engineered a fault-tolerant dataloader with local caching, epoch resume, and corruption handling, plus restartable training via async sharded checkpointing.",
+        "Co-developed **PrithviWxC**, NASA's first **2.3B-param climate foundation model** with a novel local–global attention objective combining masked-token reconstruction and autoregressive rollout.",
+        "Reduced hurricane path error by **68–76%**, landfall error **4×**, and temperature downscaling RMSE by **>75%** — outperforming **GraphCast** and **FourCastNet** on benchmarks adopted by NOAA/NASA."
+      ]
     },
     {
       company: "UC Riverside — Visual Computing Group",
@@ -34,7 +41,11 @@ window.PORTFOLIO = {
       title: "Graduate Student Researcher",
       date: "Jan 2023 — Dec 2023",
       location: "Riverside, CA",
-      desc: "VLM/LLM Safety: identified a vision-encoder early-exit vulnerability in VLMs and applied Layer-wise PPO, reducing harmful responses 48% and toxicity 33% (ICML'25 Spotlight). Pose Estimation & Biometric Recognition: state-of-the-art occlusion-robust 3D pose under the IARPA BRIAR program, applied to motion correction, prediction, and infilling — then extended to biometric recognition by extracting 3D/2D pose, body-part segmentation, and silhouette without ground-truth supervision."
+      desc: [
+        "**VLM/LLM Safety**: identified a vision-encoder early-exit vulnerability in VLMs and applied Layer-wise PPO, reducing harmful responses **48%** and toxicity **33%** (**ICML'25 Spotlight**).",
+        "**Occlusion-robust 3D Pose**: state-of-the-art 3D human pose estimation under the **IARPA BRIAR** program, applied to motion correction, prediction, and infilling.",
+        "**Biometric Recognition**: extended pose work to extract 3D/2D pose, body-part segmentation, and silhouette without ground-truth supervision."
+      ]
     },
     {
       company: "Indian Institute of Science (IISc), Bangalore",
@@ -42,31 +53,10 @@ window.PORTFOLIO = {
       title: "Research Assistant, Visual Computing Lab",
       date: "Jul 2021 — Jul 2022",
       location: "Bengaluru, India",
-      desc: "Source-free Domain Adaptation: addressed source-free single- and multi-target DA, achieving state-of-the-art accuracy across popular benchmarks (WACV). Adversarial Vulnerability: developed a holistic sample-level vulnerability metric and applied it to data-efficient knowledge distillation (CVPR-W)."
-    },
-    {
-      company: "DRDO — CAIR Lab",
-      url: "https://drdo.gov.in/",
-      title: "Computer Vision Research Intern",
-      date: "Jul 2020 — Sept 2020",
-      location: "Bengaluru, India",
-      desc: "Object detection and tracking pipeline for drone cameras at 100m altitude; pixel-wise pose estimation and GPS coordinate extraction."
-    },
-    {
-      company: "National University of Singapore",
-      url: "http://www.nus.edu.sg/",
-      title: "Deep Learning Research Intern (Remote)",
-      date: "Apr 2020 — Nov 2020",
-      location: "Singapore",
-      desc: "Tracking gaits of origami robots under Prof. Hongliang Ren at the Medical Mechatronics Lab; 6D pose estimation pipeline."
-    },
-    {
-      company: "IEEE VNIT Student Branch",
-      url: "https://www.ieee.org/",
-      title: "Chairman",
-      date: "Jul 2019 — Jul 2020",
-      location: "VNIT Nagpur, India",
-      desc: "Led the council of the technical society; ran initiatives and workshops across the student body."
+      desc: [
+        "**Source-free Domain Adaptation**: tackled source-free single- and multi-target DA, achieving state-of-the-art accuracy across popular benchmarks (**WACV**).",
+        "**Adversarial Vulnerability**: developed a holistic sample-level vulnerability metric and applied it to data-efficient knowledge distillation (**CVPR-W**)."
+      ]
     }
   ],
   news: [

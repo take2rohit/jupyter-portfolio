@@ -131,13 +131,18 @@ function NewsOut() {
 function ExperienceOut() {
   return (
     <div className="exp-rows">
-      {D.experience.map((e, i) => (
-        <div className="item" key={i}>
-          <div className="head">{e.title}</div>
-          <div className="sub"><a href={e.url} target="_blank" rel="noopener">{e.company}</a> · {e.location} · {e.date}</div>
-          <div className="desc">{e.desc}</div>
-        </div>
-      ))}
+      {D.experience.map((e, i) => {
+        const points = Array.isArray(e.desc) ? e.desc : [e.desc];
+        return (
+          <div className="item" key={i}>
+            <div className="head">{e.title}</div>
+            <div className="sub"><a href={e.url} target="_blank" rel="noopener">{e.company}</a> · {e.location} · {e.date}</div>
+            <ul className="desc">
+              {points.map((p, j) => <li key={j}>{md(p)}</li>)}
+            </ul>
+          </div>
+        );
+      })}
     </div>
   );
 }
